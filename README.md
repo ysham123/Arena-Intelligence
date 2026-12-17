@@ -1,33 +1,18 @@
-<p align="center">
-  <img src=".github/assets/banner.svg" alt="Arena Intelligence — Simulation, reasoning, and deterministic replay" width="100%" />
-</p>
+# Arena Intelligence
 
-<p align="center">
-  <a href="https://github.com/ysham123/Arena-Intelligence/actions/workflows/ci.yml"><img src="https://github.com/ysham123/Arena-Intelligence/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-  <a href="https://github.com/ysham123/Arena-Intelligence/releases/tag/v0.2.0"><img src="https://img.shields.io/badge/release-v0.2.0-0F172A?style=flat-square&color=D97706" alt="Release v0.2.0" /></a>
-  <img src="https://img.shields.io/badge/C%2B%2B20-Simulation-0F172A?style=flat-square&logo=cplusplus&logoColor=38BDF8" alt="C++20" />
-  <img src="https://img.shields.io/badge/Python_%2B_React-Evaluation_UI-0F172A?style=flat-square" alt="Python + React" />
-  <a href="https://yosefshammout.com/projects/arena-intelligence"><img src="https://img.shields.io/badge/Case_Study-yosefshammout.com-0F172A?style=flat-square&logo=safari&logoColor=F59E0B" alt="Case Study" /></a>
-</p>
+[![Offline checks](https://github.com/ysham123/Arena-Intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/ysham123/Arena-Intelligence/actions/workflows/ci.yml)
+[![Release v0.2.0](https://img.shields.io/badge/release-v0.2.0-18181B?style=flat-square)](https://github.com/ysham123/Arena-Intelligence/releases/tag/v0.2.0)
+![C++20](https://img.shields.io/badge/C%2B%2B20_%2B_Python_%2B_React-18181B?style=flat-square)
 
-<p align="center">
-  <a href="https://github.com/ysham123/Arena-Intelligence/releases/tag/v0.2.0">Download v0.2.0</a> ·
-  <a href="#architecture">Architecture</a> ·
-  <a href="#measured-results">Measured results</a> ·
-  <a href="docs/install.md">Installation</a> ·
-  <a href="docs/integration.md">Integration contract</a> ·
-  <a href="reports/engineering-report.md">Engineering report</a>
-</p>
+**Simulation, reasoning, and replay for defense autonomy engineering.**
 
----
-
-Arena is a local evaluation workspace for studying how reasoning agents behave when observations are incomplete, reports arrive late, and inference takes longer than a control update. It connects a deterministic C++20 simulation to asynchronous Python agents, then makes every recommendation, rejection, and outcome available for review.
+Arena is a local evaluation workspace for studying how reasoning agents behave when observations are incomplete, reports arrive late, and inference takes longer than a control update. It connects a deterministic C++ simulation to asynchronous Python agents, then makes every recommendation, rejection, and outcome available for review.
 
 The core engineering question is practical: **can a reasoning agent produce useful, evidence-grounded objectives while a faster controller keeps operating?** Arena provides the simulation, validated interfaces, failure recovery, and experiments needed to investigate it.
 
-<p align="center">
-  <img src="docs/product-preview.png" width="900" alt="Arena review workspace showing an evidence-linked forecast failure" />
-</p>
+[Download v0.2.0](https://github.com/ysham123/Arena-Intelligence/releases/tag/v0.2.0) · [Installation](docs/install.md) · [Integration contract](docs/integration.md) · [Measured results](reports/engineering-report.md) · [Case study](https://yosefshammout.com/projects/arena-intelligence)
+
+![Arena review workspace showing an evidence-linked forecast failure](docs/product-preview.png)
 
 ## The engineering workflow
 
